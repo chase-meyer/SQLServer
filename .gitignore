@@ -1,5 +1,39 @@
-.vs
-temp*
+# --- Visual Studio / SSMS / Azure Data Studio ---
+.vs/
+*.suo
+*.user
+*.sqlproj.user
+bin/
+obj/
 
+# --- Scratch / temp files ---
+temp*
+tmp/
+*.tmp
+scratch.sql
+
+# --- Logs ---
 *.log
-*.txt
+
+# --- SQL Server data & backup artifacts (never commit these) ---
+*.bak
+*.trn
+*.mdf
+*.ndf
+*.ldf
+*.bacpac
+*.dacpac
+
+# --- Secrets / connection info (keep credentials out of the archive) ---
+*.env
+.env
+secrets*.json
+appsettings.*.json
+*.publish.xml
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+
+# NOTE: plain-text notes are tracked. If you keep local-only scratch text,
+# name it scratch.sql or place it under tmp/ so it is ignored.
